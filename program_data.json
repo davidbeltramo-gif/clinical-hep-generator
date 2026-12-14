@@ -1,0 +1,140 @@
+{
+  "programTitle": "Home Exercise Program",
+  "programSubtitle": "Shoulder, Core & Functional Strength",
+  "programCode": "HEP-SH-11",
+  "patientFields": {
+    "patientName": "",
+    "date": "2026-12-14",
+    "clinician": "",
+    "frequency": "3-4x / week"
+  },
+  "precaution": {
+    "tag": "STOP / REMOVE",
+    "headline": "Remove chest flys from independent strength training program.",
+    "detail": "Pause all dumbbell, cable, and machine chest flys until cleared by your PT."
+  },
+  "safetyLine": "Work in a pain-free or mild tolerable range only. Stop if you feel sharp, pinching, or unstable joint symptoms.",
+  "exercises": [
+    {
+      "num": "01",
+      "title": "Monkey Bar Hang (Neutral Grip)",
+      "dosing": "2-3 sets x 30s hold  |  Neutral grip (palms facing inward)",
+      "imageFile": "ex00_monkey_bar_hang.png",
+      "cues": [
+        "Grip overhead monkey bars with a neutral grip (palms facing inward, shoulder-width apart) and hang tall with straight arms.",
+        "Keep ribs stacked down and breathe steadily; use light foot support if needed and step down cleanly without dropping."
+      ],
+      "progression": "Reduce foot assistance until holding crisp, pain-free 30-second unassisted hangs."
+    },
+    {
+      "num": "02",
+      "title": "PVC \"Dislocate\" (Pass-Through)",
+      "dosing": "2 sets x 8-10 slow reps  |  PVC cut to shoulder height",
+      "imageFile": "ex01_pvc_dislocate.png",
+      "cues": [
+        "Hold the shoulder-height PVC pipe with a wide overhand grip near the ends.",
+        "Keep both elbows locked straight as you arc smoothly overhead and behind your hips, ribs down."
+      ],
+      "progression": "Gradually narrow grip only when full range stays smooth and straight-armed."
+    },
+    {
+      "num": "03",
+      "title": "Band External Rotation (ER) with Towel Roll",
+      "dosing": "2-3 sets x 12-15 reps / side  |  Low anchor (hip height)",
+      "imageFile": "ex02_band_er_towel.png",
+      "cues": [
+        "Anchor band low at hip height on non-working side; pin rolled towel between inner elbow and ribs.",
+        "Keep elbow locked at 90 deg and wrist straight; rotate forearm outward on a slight upward diagonal."
+      ],
+      "progression": "Slow 3s return; increase band tension once 3x15 stays steady with no shoulder shrug."
+    },
+    {
+      "num": "04",
+      "title": "Band Internal Rotation (IR) with Towel Roll",
+      "dosing": "2-3 sets x 12-15 reps / side  |  Mid-arm height anchor",
+      "imageFile": "ex03_band_ir_towel.png",
+      "cues": [
+        "Anchor band at mid-arm height on working side; pin rolled towel between inner elbow and ribs.",
+        "Keep elbow locked at 90 deg; pull forearm inward on a slight downward diagonal without rolling shoulder forward."
+      ],
+      "progression": "Slow 3s return; increase band tension once shoulder stays open and level through 3x15."
+    },
+    {
+      "num": "05",
+      "title": "PNF Diagonal Extension",
+      "dosing": "2-3 sets x 10-12 reps / arm  |  High band anchor",
+      "imageFile": "ex04_pnf_extension.png",
+      "cues": [
+        "Start high-outside in flexion with THUMB UP; pull diagonally down across body to opposite hip with THUMB DOWN.",
+        "Keep elbow straight, torso square forward, and control the return back up to thumb up."
+      ],
+      "progression": "Step slightly forward or increase band tension once rotation stays smooth with zero shrug."
+    },
+    {
+      "num": "06",
+      "title": "Front Plank on Elbows",
+      "dosing": "2-3 sets  |  30s hold -> progress up to 60s",
+      "imageFile": "ex05_front_plank.png",
+      "cues": [
+        "Elbows stacked directly under shoulders, forearms parallel; gently push elbows into mat.",
+        "Tuck tailbone (posterior pelvic tilt) and squeeze glutes to hold a completely straight lower back."
+      ],
+      "progression": "Start at 30s holds; add 5-10s per week up to 60s with zero low-back sag."
+    },
+    {
+      "num": "07",
+      "title": "Side Plank on Elbows",
+      "dosing": "2-3 sets x 20-30s / side  |  Later upgrade: Reach-Through / Reach-Up",
+      "imageFile": "ex06_side_plank.png",
+      "cues": [
+        "Baseline (left): Bottom elbow under shoulder, hips lifted in a straight line, top hand resting on hip (no arm motion).",
+        "Later upgrade (right): Thread top arm smoothly under ribs and reach back up while keeping hips high."
+      ],
+      "progression": "Build steady static holds first; later progress to reach-through / reach-up rotation."
+    },
+    {
+      "num": "08",
+      "title": "Supine Plank on Elbows",
+      "dosing": "2-3 sets  |  15s hold -> progress up to 45s",
+      "imageFile": "ex07_supine_plank.png",
+      "cues": [
+        "Face up on elbows directly under shoulders, heels planted, toes up; press elbows down to lift chest.",
+        "Squeeze glutes to hold a straight ear-to-heel line with chin gently tucked (do not drop head back)."
+      ],
+      "progression": "Start at 15s holds; add 5s per week up to 45s with level hips and open chest."
+    },
+    {
+      "num": "09",
+      "title": "TRX Rows",
+      "dosing": "3 sets x 10-12 reps  |  Progress upright -> horizontal",
+      "imageFile": "ex09_trx_rows.png",
+      "cues": [
+        "Maintain a straight head-to-heel line; pull chest toward handles with elbows tracking close to ribs.",
+        "Keep shoulders down away from ears and lower slowly over 2-3s without hip sag."
+      ],
+      "progression": "Start more upright (left); walk feet forward toward anchor to work closer to horizontal (right)."
+    },
+    {
+      "num": "10",
+      "title": "Unilateral Weight Plate Carry (45# Plate)",
+      "dosing": "2-3 sets x 30-45s (or 40-60 ft) / side  |  45 lb plate",
+      "imageFile": "ex10_plate_carry.png",
+      "cues": [
+        "Hold one 45# plate vertically 1-2 in off outer thigh; hinge with a flat back to lift and set down.",
+        "Walk tall and slow with shoulders and hips strictly level — zero leaning away from the weight."
+      ],
+      "progression": "Extend carry duration or distance once posture and shoulder level stay rock-solid."
+    },
+    {
+      "num": "11",
+      "title": "Single-Arm Overhead (OH) Press — Elbow Tight, Neutral Wrist",
+      "dosing": "3 sets x 8-12 reps / arm  |  One arm at a time, neutral grip",
+      "imageFile": "ex08_oh_press.png",
+      "cues": [
+        "Hold one dumbbell in a neutral hammer grip (palm inward, wrist straight); let the free arm hang relaxed.",
+        "Keep working elbow tucked tightly in front of your body (~30 deg forward) and press straight overhead without leaning sideways."
+      ],
+      "progression": "Increase load only when all reps per arm stay smooth with a tight elbow, neutral wrist, and level ribs."
+    }
+  ]
+}
